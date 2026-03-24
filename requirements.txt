@@ -1,0 +1,4 @@
+markdownify
+python-docx
+openpyxl
+click
